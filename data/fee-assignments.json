@@ -928,5 +928,235 @@
     "dueDate": "2026-11-15",
     "createdAt": "2026-10-31",
     "autoAssigned": true
+  },
+  {
+    "id": "22dd26b2-eb21-4a9a-b582-2a7c45a1dadc",
+    "studentId": "9b5fccf7-1a55-48ab-b4ee-c65bef557736",
+    "feeTypeId": "mpldcrt6d6pres",
+    "amount": "800",
+    "period": "November",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-02",
+    "autoAssigned": true
+  },
+  {
+    "id": "66d1dd09-4e2f-4657-810b-8bef52781f7d",
+    "studentId": "8adc2146-91e6-4ba1-aba5-22b73f97f2a2",
+    "feeTypeId": "mpldcrt6d6pres",
+    "amount": "800",
+    "period": "November",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-02",
+    "autoAssigned": true
+  },
+  {
+    "id": "a43078df-b16c-41ee-a48d-a4c20beb7fd0",
+    "studentId": "mq2kxybjqafi",
+    "feeTypeId": "mpldcrt6d6pres",
+    "amount": "800",
+    "period": "November",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-02",
+    "autoAssigned": true
+  },
+  {
+    "id": "0eb4b6bf-9f11-4b63-9785-63808830827e",
+    "studentId": "d7394d8c-da78-4b8b-9683-1228f5383b7b",
+    "feeTypeId": "mpldcrt6d6pres",
+    "amount": "800",
+    "period": "November",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-02",
+    "autoAssigned": true
+  },
+  {
+    "id": "06709e2d-27b1-48b0-a6e8-fdc3639f8ad8",
+    "studentId": "820c6619-7672-425e-8067-fef24c8e0748",
+    "feeTypeId": "mpldcrt6d6pres",
+    "amount": "800",
+    "period": "November",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-02",
+    "autoAssigned": true
+  },
+  {
+    "id": "35de418e-6b8b-40bb-8dc6-67fdf8818db7",
+    "studentId": "10ee090c-7e27-4dbd-90c3-83ee23be05fe",
+    "feeTypeId": "mpldcrt6d6pres",
+    "amount": "800",
+    "period": "November",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-02",
+    "autoAssigned": true
+  },
+  {
+    "id": "b1ae2004-4898-4e8c-b8b5-f321abb2a8a0",
+    "studentId": "7da4047b-cbee-4dd0-845e-711e3c4ac925",
+    "feeTypeId": "mpldcrt6d6pres",
+    "amount": "700",
+    "period": "November",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-02",
+    "autoAssigned": true
+  },
+  {
+    "id": "d99bd0c4-d517-491b-96d3-e5e7d5337740",
+    "studentId": "566cd6bc-de95-4df2-9469-5452005cae47",
+    "feeTypeId": "mpldcrt6d6pres",
+    "amount": "800",
+    "period": "November",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-02",
+    "autoAssigned": true
+  },
+  {
+    "id": "c7633d1e-1245-4ae1-af85-573e00538d10",
+    "studentId": "1dbf8ee3-06e6-49b1-b066-95dc9e9dcd2b",
+    "feeTypeId": "mpldcrt6d6pres",
+    "amount": "800",
+    "period": "November",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-02",
+    "autoAssigned": true
+  },
+  {
+    "id": "c463d3fb-3bcc-47bc-8dfa-0c337c8263dd",
+    "studentId": "f09f3942-9d65-4f47-9b20-df4bafecb8d7",
+    "feeTypeId": "mpldcrt6d6pres",
+    "amount": "700",
+    "period": "November",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-02",
+    "autoAssigned": true
+  },
+  {
+    "id": "82b53679-f215-4caf-ad63-43254278d253",
+    "studentId": "mr25jnjwfl28",
+    "feeTypeId": "mpldcrt6d6pres",
+    "amount": "700",
+    "period": "November",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-02",
+    "autoAssigned": true
+  },
+  {
+    "id": "faf36da9-9832-4910-a456-220784400cc9",
+    "studentId": "mr25k9yywyly",
+    "feeTypeId": "mpldcrt6d6pres",
+    "amount": "700",
+    "period": "November",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-02",
+    "autoAssigned": true
+  },
+  {
+    "id": "9c344433-bdeb-4991-95bc-b583a7fbe132",
+    "studentId": "mr25knte8k78",
+    "feeTypeId": "mpldcrt6d6pres",
+    "amount": "700",
+    "period": "November",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-02",
+    "autoAssigned": true
+  },
+  {
+    "id": "1aec324e-ae28-4431-aae7-ba0fb2528572",
+    "studentId": "mr25ls7dzffe",
+    "feeTypeId": "mpldcrt6d6pres",
+    "amount": "700",
+    "period": "November",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-02",
+    "autoAssigned": true
+  },
+  {
+    "id": "1769a1cb-2020-4de6-8ce4-1c8fa52ee7f3",
+    "studentId": "mr5t4whs2b8z",
+    "feeTypeId": "mpldcrt6d6pres",
+    "amount": "700",
+    "period": "November",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-02",
+    "autoAssigned": true
+  },
+  {
+    "id": "d3427d29-702b-4880-ba0b-f776e1b293c4",
+    "studentId": "mq2kwdurb37v",
+    "feeTypeId": "mpldcrt6d6pres",
+    "amount": "600",
+    "period": "November",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-02",
+    "autoAssigned": true
+  },
+  {
+    "id": "e56877d9-c9b4-485f-9971-c492bdd8d925",
+    "studentId": "17e4f321-1381-46a6-b468-931e37aaa22d",
+    "feeTypeId": "mpldcrt6d6pres",
+    "amount": "700",
+    "period": "November",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-02",
+    "autoAssigned": true
+  },
+  {
+    "id": "e1b2c42f-817c-459e-b4b0-509d4314ea9c",
+    "studentId": "mr25mkux7z13",
+    "feeTypeId": "mpldcrt6d6pres",
+    "amount": "700",
+    "period": "November",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-02",
+    "autoAssigned": true
+  },
+  {
+    "id": "c53dce21-4303-45cb-9624-ef66c945e674",
+    "studentId": "0b3c39f7-bc35-45c7-9d7f-1131b2817499",
+    "feeTypeId": "mpldcrt6d6pres",
+    "amount": "800",
+    "period": "November",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-02",
+    "autoAssigned": true
+  },
+  {
+    "id": "89e075de-8875-4503-aa46-0d8128bc2f79",
+    "studentId": "affcc846-ecb5-4892-b3e9-06c28bd68656",
+    "feeTypeId": "mpldcrt6d6pres",
+    "amount": "800",
+    "period": "November",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-02",
+    "autoAssigned": true
+  },
+  {
+    "id": "55cb0d5a-9dc8-472e-91dc-ddc21bf1b021",
+    "studentId": "c09128c7-8798-4e8d-a738-f454beb19cf9",
+    "feeTypeId": "mpldcrt6d6pres",
+    "amount": "700",
+    "period": "November",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-02",
+    "autoAssigned": true
+  },
+  {
+    "id": "dd65aa46-8ae1-4053-939d-6b125e0cb3d9",
+    "studentId": "6ede87fe-c24b-4ab9-80d7-ad3f10685d8e",
+    "feeTypeId": "mpldcrt6d6pres",
+    "amount": "800",
+    "period": "November",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-02",
+    "autoAssigned": true
+  },
+  {
+    "id": "3ef43dab-9c11-4304-a60f-a434f5992dba",
+    "studentId": "954ab1bd-f3cb-4fa2-94b7-cf31e3cd81ee",
+    "feeTypeId": "mpldcrt6d6pres",
+    "amount": "800",
+    "period": "November",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-02",
+    "autoAssigned": true
   }
 ]
