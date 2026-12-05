@@ -240,18 +240,6 @@
     "photo": ""
   },
   {
-    "id": "9ff935d1-728f-4f4e-beae-7b7822b837b1",
-    "name": "vimalesh ",
-    "phone": "9962826359",
-    "phone2": "",
-    "class": "Class 9",
-    "fee": "",
-    "enrollDate": "2026-08-08",
-    "closeDate": "",
-    "status": "inactive",
-    "photo": ""
-  },
-  {
     "id": "affcc846-ecb5-4892-b3e9-06c28bd68656",
     "name": "PREM 12TH TUITION ",
     "phone": "0000000000",
@@ -342,6 +330,18 @@
     "phone2": "",
     "class": "Class 10",
     "fee": "700",
+    "enrollDate": "2026-12-05",
+    "closeDate": "",
+    "status": "active",
+    "photo": ""
+  },
+  {
+    "id": "9ff935d1-728f-4f4e-beae-7b7822b837b1",
+    "name": "vimalesh ",
+    "phone": "9962826359",
+    "phone2": "",
+    "class": "Class 9",
+    "fee": "",
     "enrollDate": "2026-12-05",
     "closeDate": "",
     "status": "active",
