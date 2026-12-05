@@ -252,18 +252,6 @@
     "photo": ""
   },
   {
-    "id": "mq2kx70yp2na",
-    "name": "THARUN 10TH",
-    "phone": "9597848336",
-    "phone2": "",
-    "class": "Class 10",
-    "fee": "700",
-    "enrollDate": "2026-06-15",
-    "closeDate": "",
-    "status": "inactive",
-    "photo": ""
-  },
-  {
     "id": "affcc846-ecb5-4892-b3e9-06c28bd68656",
     "name": "PREM 12TH TUITION ",
     "phone": "0000000000",
@@ -345,6 +333,18 @@
     "enrollDate": "2026-06-06",
     "closeDate": "",
     "status": "inactive",
+    "photo": ""
+  },
+  {
+    "id": "mq2kx70yp2na",
+    "name": "THARUN 10TH",
+    "phone": "9597848336",
+    "phone2": "",
+    "class": "Class 10",
+    "fee": "700",
+    "enrollDate": "2026-12-05",
+    "closeDate": "",
+    "status": "active",
     "photo": ""
   }
 ]
