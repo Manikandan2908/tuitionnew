@@ -1054,5 +1054,29 @@
     "date": "2026-12-03",
     "note": "",
     "recordedAt": "2026-12-03"
+  },
+  {
+    "id": "a76877e8-e76f-4ddc-a3b9-3e6dfd791068",
+    "studentId": "mr25mkux7z13",
+    "feeTypeId": "mpldcrt6d6pres",
+    "feeAssignmentId": "5012fe00-4ae6-4436-a737-9d23964b7c36",
+    "feeTypeName": "Monthly Tuition",
+    "period": "October",
+    "amount": "700",
+    "date": "2026-12-07",
+    "note": "",
+    "recordedAt": "2026-12-07"
+  },
+  {
+    "id": "532a26b8-b55e-4c7e-a723-64c2a481a3b6",
+    "studentId": "mr25mkux7z13",
+    "feeTypeId": "mpldcrt6d6pres",
+    "feeAssignmentId": "e1b2c42f-817c-459e-b4b0-509d4314ea9c",
+    "feeTypeName": "Monthly Tuition",
+    "period": "November",
+    "amount": "700",
+    "date": "2026-12-07",
+    "note": "",
+    "recordedAt": "2026-12-07"
   }
 ]
