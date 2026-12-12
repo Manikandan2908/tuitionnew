@@ -108,18 +108,6 @@
     "photo": ""
   },
   {
-    "id": "mr25jnjwfl28",
-    "name": "MONISH 11TH ACCOUNTS",
-    "phone": "9176436087",
-    "phone2": "",
-    "class": "Class 11",
-    "fee": "700",
-    "enrollDate": "2026-07-01",
-    "closeDate": "",
-    "status": "active",
-    "photo": ""
-  },
-  {
     "id": "mr25k9yywyly",
     "name": "SUJAN 11TH",
     "phone": "9942418017",
@@ -345,6 +333,18 @@
     "enrollDate": "2026-12-05",
     "closeDate": "",
     "status": "active",
+    "photo": ""
+  },
+  {
+    "id": "mr25jnjwfl28",
+    "name": "MONISH 11TH ACCOUNTS",
+    "phone": "9176436087",
+    "phone2": "",
+    "class": "Class 11",
+    "fee": "700",
+    "enrollDate": "2026-07-01",
+    "closeDate": "",
+    "status": "inactive",
     "photo": ""
   }
 ]
