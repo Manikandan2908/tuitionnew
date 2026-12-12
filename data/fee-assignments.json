@@ -770,16 +770,6 @@
     "autoAssigned": true
   },
   {
-    "id": "25e9db82-195f-44b8-a892-86f3fb6c2fd3",
-    "studentId": "566cd6bc-de95-4df2-9469-5452005cae47",
-    "feeTypeId": "mpldcrt6d6pres",
-    "amount": "800",
-    "period": "October",
-    "dueDate": "2026-11-15",
-    "createdAt": "2026-10-31",
-    "autoAssigned": true
-  },
-  {
     "id": "4d5b2629-a2ff-4c5b-9dc5-d61f1cd0d1d7",
     "studentId": "1dbf8ee3-06e6-49b1-b066-95dc9e9dcd2b",
     "feeTypeId": "mpldcrt6d6pres",
