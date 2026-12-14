@@ -298,5 +298,17 @@
     "closeDate": "",
     "status": "inactive",
     "photo": ""
+  },
+  {
+    "id": "49fd5649-8893-482d-af17-5b317fa6d90e",
+    "name": "NITHISH 11TH BUSINESS MATHS",
+    "phone": "0000000000",
+    "phone2": "",
+    "class": "Class 11",
+    "fee": "",
+    "enrollDate": "2026-12-14",
+    "closeDate": "",
+    "status": "active",
+    "photo": ""
   }
 ]
