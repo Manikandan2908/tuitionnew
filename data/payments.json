@@ -1222,5 +1222,17 @@
     "date": "2026-12-15",
     "note": "",
     "recordedAt": "2026-12-15"
+  },
+  {
+    "id": "128779ba-4426-4be7-b50c-6b758453ebaf",
+    "studentId": "affcc846-ecb5-4892-b3e9-06c28bd68656",
+    "feeTypeId": "mpldcrt6d6pres",
+    "feeAssignmentId": "89e075de-8875-4503-aa46-0d8128bc2f79",
+    "feeTypeName": "Monthly Tuition",
+    "period": "November",
+    "amount": "800",
+    "date": "2026-12-15",
+    "note": "",
+    "recordedAt": "2026-12-15"
   }
 ]
